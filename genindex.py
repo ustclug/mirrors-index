@@ -11,14 +11,10 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import gencontent
 import genservernews
-from utils import CONFIG_FOLDER, atomic_write, get_isolist
+from utils import atomic_write, get_isolist, load_descriptions
 
 BASEDIR = os.path.dirname(__file__)
-with open(CONFIG_FOLDER / "descriptions.json") as source:
-    descriptions = json.load(source)
-    descriptions_by_name = {
-        name.lower(): description for name, description in descriptions.items()
-    }
+descriptions_by_name = load_descriptions(gencontent.LANGUAGE)
 
 
 def index_json(repolist, isoinfo, newslist, generated_at):
@@ -100,7 +96,7 @@ def main():
 
     genmirrorz.collect_repo_contributions(metadata)
     repolist = list(gencontent.generate_repo_list(metadata, outdir=outdir))
-    isoinfo = get_isolist()
+    isoinfo = get_isolist(gencontent.LANGUAGE)
     newslist = genservernews.get_server_news(logger)
     now = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
 

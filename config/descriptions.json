@@ -1,155 +1,614 @@
 {
-    "adoptium": "Eclipse Temurin 的 OpenJDK 二进制包",
-    "alpine": "Alpine Linux 的安装镜像和官方软件包仓库",
-    "anaconda": "用于科学计算的 Python 发行版",
-    "anthon": "Anthon Linux（安同 Linux）的安装镜像和官方软件包仓库",
-    "aosp": "Android 操作系统源代码",
-    "aosp-monthly": "AOSP（Android 系统源码）镜像每月打包",
-    "apache": "Apache 基金会赞助的各个项目",
-    "archive.raspberrypi.org": "一些专为树莓派提供的 Debian 软件包",
-    "archlinux": "Arch Linux 的安装镜像和官方软件包仓库",
-    "archlinuxarm": "用于 ARM 平台的 Arch Linux 镜像和软件包仓库",
-    "archlinuxcn": "由 Arch Linux 中文社区驱动的非官方用户仓库，包含中文用户常用软件、工具、字体/美化包等",
-    "armbian": "Armbian（面向 ARM 单板机的发行版）的软件源",
-    "armbian-dl": "Armbian 的安装镜像",
-    "bioc": "开源的基因数据分析处理工具",
-    "bjlx": "北京龙芯 & Debian 俱乐部的公开软件源",
-    "blackarch": "用于安全评估的基于 Arch Linux 的轻量级发行版",
-    "bmclapi": "BMCLAPI 提供的 Minecraft Maven 依赖文件",
-    "brew.git": "Homebrew 包管理器的源码 Git 仓库",
-    "cachyos": "CachyOS 的安装镜像和官方软件包仓库",
-    "centos-cloud": "适用于云平台的 CentOS 通用系统镜像",
-    "centos-stream": "CentOS Stream 的安装镜像和官方软件包仓库",
-    "centos-vault": "已停止维护的 CentOS 历史版本软件包仓库",
-    "ceph": "高性能对象存储和文件系统",
-    "cpan": "Perl 语言软件库",
-    "cran": "R 语言的可执行文件、源代码和说明文件，也收录了各种用户撰写的软件包",
-    "crates.io": "Rust 语言的软件包文件与索引",
-    "crates.io-index": "Rust 软件包注册表 crates.io 的索引",
-    "ctan": "TeX 的各种发行版、软件包和文档",
-    "ctex": "CTEX 安装镜像存档",
-    "cygwin": "Cygwin 官方软件包仓库",
-    "deb-multimedia": "面向 Debian 的第三方多媒体软件包仓库",
-    "debian": "Debian Linux 的官方软件包仓库",
-    "debian-cd": "Debian Linux 的安装镜像",
-    "debian-cdimage": "Debian 每日和每周构建的安装镜像",
-    "debian-multimedia": "Debian Linux 第三方多媒体软件源",
-    "debian-security": "Debian Linux 的安全更新",
-    "debiancn": "Debian 中文社区维护的软件包仓库",
-    "debuginfod": "部分发行版的调试符号服务器缓存",
-    "deepin": "Deepin Linux 的官方软件包仓库",
-    "deepin-cd": "Deepin Linux 的安装镜像",
-    "docker-ce": "Docker Community Edition 的安装包",
-    "elpa": "Emacs 内建包管理器 package.el 的软件源",
-    "elrepo": "RHEL 及其变体的 RPM 软件包仓库",
-    "emacs.git": "GNU Emacs 的源码 Git 仓库",
-    "epel": "企业版 Linux 附加软件包",
-    "epel-archive": "历史版本的企业版 Linux 附加软件包",
-    "fedora": "Fedora Linux 的安装镜像和官方软件包仓库",
-    "fedora-altarch": "Fedora Linux 额外平台的安装镜像和官方软件包仓库",
-    "flathub": "面向 Linux 桌面的 Flatpak 应用仓库",
-    "freebsd": "FreeBSD 的安装镜像和系统发布文件",
-    "freebsd-pkg": "FreeBSD 的官方二进制软件包仓库",
-    "freebsd-ports": "FreeBSD Ports 软件集合",
-    "gentoo": "Gentoo Linux 的 Stage 3 镜像",
-    "gentoo-portage": "Gentoo Linux 的 Portage 包管理器镜像源（HTTP / rsync 访问）",
-    "gentoo.git": "Gentoo Linux 源代码镜像的 Git 仓库",
-    "ghcup": "GHCup 提供的 Haskell 工具链安装元数据与二进制文件",
-    "gimp": "GIMP 图像处理软件的源码与发布文件",
-    "github-release": "一些项目的 Github Release 镜像",
-    "gmt": "通用制图工具 GMT 的源码与发布文件",
-    "gmtdata": "GMT 使用的全球地理与地球科学数据集",
-    "gnu": "GNU 项目的软件包（源代码、文档和部分平台的二进制文件）",
-    "hackage": "Haskell 社区的中心软件包仓库",
-    "homebrew-bottles": "预编译的 Homebrew 软件包",
-    "immortalwrt": "面向路由器和嵌入式设备的 ImmortalWrt 固件与软件包",
-    "incus": "Incus 系统容器与虚拟机管理器的软件包",
-    "influxdata": "时间序列数据平台",
-    "jenkins": "用 Java 编写的持续集成框架",
-    "julia-releases": "Julia 二进制程序镜像",
-    "kali": "Kali Linux 的官方软件包仓库",
-    "kali-images": "Kali Linux 的安装镜像",
-    "kde-application": "KDE 应用程序源码镜像",
-    "kernel.org": "kernel.org 托管的 Linux 内核及相关项目发布文件",
-    "knoppix": "基于 Debian 的 Live Linux 发行版 KNOPPIX",
-    "knoppix-dvd": "KNOPPIX 的 DVD 安装镜像",
-    "kubernetes": "Kubernetes 是用于集群自动部署和管理的开源系统",
-    "lfs": "Linux From Scratch 构建系统所需的源码包",
-    "libnvidia-container": "NVIDIA Container Toolkit 的软件包",
-    "libreelec": "面向家庭影院设备的 LibreELEC 系统镜像",
-    "lineageos": "最大的社区 Android 发行版之一 Lineage 的 ROM",
-    "linux.git": "Linux 内核源代码的 Git 仓库",
-    "linuxmint": "Linux Mint 的官方软件源",
-    "linuxmint-cd": "Linux Mint 的安装镜像",
-    "loongson": "用于龙芯电脑的软件包",
-    "manjaro": "Manjaro Linux 的官方软件源",
-    "mariadb": "衍生于 MySQL 的开源关系数据库",
-    "monitoring-plugins": "Nagios 等监控系统使用的检查插件",
-    "mooncakes": "MoonBit 语言的软件包仓库",
-    "mooncakes.git": "MoonBit 软件包索引的 Git 仓库",
-    "mozilla": "Mozilla APT 软件源",
-    "msys2": "用于编译原生 Windows 程序的类 Linux 开发环境",
-    "mysql-repo": "MySQL 数据库的官方软件包仓库",
-    "neurodebian": "用于神经科学研究的 Debian 软件包源",
-    "nginx": "Nginx Web 服务器的源码与发布文件",
-    "nix-channels": "Nixpkgs 软件包发行版",
-    "node": "预编译的 Node.js 二进制程序",
-    "openeuler": "openEuler Linux 的安装镜像和官方软件包仓库",
-    "openresty": "基于 Nginx 与 Lua 的高性能 Web 平台",
-    "opensuse": "openSUSE 的安装镜像和官方软件包仓库",
-    "openvz": "OpenVZ 容器虚拟化平台的模板与软件包",
-    "openwrt": "OpenWrt/LEDE 软件包镜像源",
-    "packaging-gitea": "Gitea 的 Debian 和 Ubuntu 软件包",
-    "packaging-gitea-act-runner": "Gitea Actions Runner 的 Debian 和 Ubuntu 软件包",
-    "packman": "为 Debian、Fedora、openSUSE、Ubuntu 提供额外和过期软件包的仓库",
-    "parrot": "Parrot Linux（专注于安全审计的 Linux 发行版）的安装映像和官方软件源",
-    "percona": "Percona 数据库产品的软件包仓库",
-    "postmarketos": "面向移动设备的 postmarketOS 软件包仓库",
-    "proxmox": "服务器虚拟化环境 Linux 发行版 Proxmox VE",
-    "puppy": "为家用电脑设计的轻量级 Linux 发行版",
-    "pypi": "Python 软件包索引源",
-    "python": "Python 官方源码、软件、文档仓库",
-    "qtproject": "跨平台软件开发库 Qt 的源码、开发工具、文档等",
-    "raspberry-pi-os-images": "Raspberry Pi OS（原 Raspbian）的安装镜像",
-    "raspberrypi": "Raspberry Pi OS 的官方软件包仓库",
-    "raspbian": "为树莓派编译的 Debian 系统软件源",
-    "raspbian-addons": "面向 Raspbian 的第三方附加软件包",
-    "remi": "包含最新版本 PHP 和 MySQL 的第三方 yum 源",
-    "rfc": "IETF 发布的 RFC 标准文档",
-    "rocky": "Rocky Linux 的安装镜像和官方软件包仓库",
-    "ros": "ROS 提供一系列程序库和工具以帮助软件开发者创建机器人应用软件",
-    "ros2": "ROS (Robot Operating System) 2.0 版本",
-    "rosdistro": "rosdep 所使用的依赖关系数据库",
-    "rpmfusion": "RPM Fusion 提供了一些 Fedora Project 和 Red Hat 不包含的软件",
-    "ruby": "Ruby 编程语言的源码与发布文件",
-    "rubygems": "RubyGems 仓库镜像",
-    "rust-static": "Rust 编程语言工具链镜像",
-    "sagemath": "构建在 NumPy, SciPy 等工具之上的开源数学软件系统",
-    "salt": "基于 Python 的配置管理与运维自动化工具",
-    "sb": "为 Debian 和 Ubuntu 构建、支持新特性的 Nginx 第三方软件包",
-    "slackware": "Linux 发行版 Slackware 的源代码和官方软件包仓库",
-    "stackage": "Haskell 项目管理器 stack 所需的元数据与 ghc 安装包的镜像",
-    "sury": "Ondřej Surý 维护的 Debian PHP 软件包",
-    "tailscale": "Tailscale 组网工具的 Linux 软件包",
-    "tdf": "自由的办公软件套件",
-    "termux": "运行在 Android 上的终端模拟器 Termux 的官方软件包仓库",
-    "termux-its-pointless": "Termux 的 its-pointless 第三方软件包仓库",
-    "trisquel": "完全由自由软件组成的 Trisquel GNU/Linux 软件包仓库",
-    "trisquel-images": "完全由自由软件组成的 Trisquel GNU/Linux 安装镜像",
-    "turnkeylinux": "预配置服务器应用的 TurnKey GNU/Linux 系统镜像",
-    "ubuntu": "流行的 Linux 发行版 Ubuntu 的安装镜像和官方软件包仓库",
-    "ubuntu-cdimage": "Ubuntu 及 Ubuntu 衍生版各版本安装镜像",
-    "ubuntu-cloud-images": "适用于公有云的 Ubuntu 安装镜像",
-    "ubuntu-old-releases": "Ubuntu 历史版本的安装镜像与软件包归档",
-    "ubuntu-ports": "Ubuntu 面向 ARM、PowerPC 等非 x86 平台的软件包仓库",
-    "ubuntu-releases": "包含近几年发行的 Ubuntu 的镜像",
-    "videolan-ftp": "简称 VLC，是一款自由、开源的跨平台多媒体播放器及框架，可播放大多数多媒体文件",
-    "vim": "Vim 文本编辑器的源码与发布文件",
-    "vyos": "面向路由器和防火墙的 VyOS 网络操作系统镜像",
-    "wine-builds": "在类 Unix 系统上运行 Windows 应用的 Wine 软件包",
-    "winget-fonts": "Windows Package Manager 使用的字体软件包索引",
-    "winget-source": "Windows Package Manager 的社区软件包索引",
-    "xbmc": "开源的多媒体播放器，原名 XBMC",
-    "xtom": "由 xTom 维护的开源软件集合",
-    "zerotier": "ZeroTier 虚拟组网工具的软件包"
+    "adoptium": {
+        "zh_CN": "Eclipse Temurin 的 OpenJDK 二进制包",
+        "en_US": "Eclipse Temurin OpenJDK binaries"
+    },
+    "alpine": {
+        "zh_CN": "Alpine Linux 的安装镜像和官方软件包仓库",
+        "en_US": "Alpine Linux installation images and official packages"
+    },
+    "anaconda": {
+        "zh_CN": "用于科学计算的 Python 发行版",
+        "en_US": "Python distribution for scientific computing"
+    },
+    "anthon": {
+        "zh_CN": "Anthon Linux（安同 Linux）的安装镜像和官方软件包仓库",
+        "en_US": "Anthon Linux installation images and official packages"
+    },
+    "aosp": {
+        "zh_CN": "Android 操作系统源代码",
+        "en_US": "Android operating system source code"
+    },
+    "aosp-monthly": {
+        "zh_CN": "AOSP（Android 系统源码）镜像每月打包",
+        "en_US": "Monthly snapshots of the Android Open Source Project mirror"
+    },
+    "apache": {
+        "zh_CN": "Apache 基金会赞助的各个项目",
+        "en_US": "Projects sponsored by the Apache Software Foundation"
+    },
+    "archive.raspberrypi.org": {
+        "zh_CN": "一些专为树莓派提供的 Debian 软件包",
+        "en_US": "Debian packages for Raspberry Pi"
+    },
+    "archlinux": {
+        "zh_CN": "Arch Linux 的安装镜像和官方软件包仓库",
+        "en_US": "Arch Linux installation images and official packages"
+    },
+    "archlinuxarm": {
+        "zh_CN": "用于 ARM 平台的 Arch Linux 镜像和软件包仓库",
+        "en_US": "Arch Linux images and packages for ARM"
+    },
+    "archlinuxcn": {
+        "zh_CN": "由 Arch Linux 中文社区驱动的非官方用户仓库，包含中文用户常用软件、工具、字体/美化包等",
+        "en_US": "Unofficial packages maintained by the Arch Linux Chinese community, including applications, tools, fonts and themes"
+    },
+    "armbian": {
+        "zh_CN": "Armbian（面向 ARM 单板机的发行版）的软件源",
+        "en_US": "Packages for Armbian, a Linux distribution for ARM single-board computers"
+    },
+    "armbian-dl": {
+        "zh_CN": "Armbian 的安装镜像",
+        "en_US": "Armbian installation images"
+    },
+    "bioc": {
+        "zh_CN": "开源的基因数据分析处理工具",
+        "en_US": "Open-source tools for genomic data analysis"
+    },
+    "bjlx": {
+        "zh_CN": "北京龙芯 & Debian 俱乐部的公开软件源",
+        "en_US": "Public package repository of the Beijing Loongson and Debian Club"
+    },
+    "blackarch": {
+        "zh_CN": "用于安全评估的基于 Arch Linux 的轻量级发行版",
+        "en_US": "Lightweight Arch Linux distribution for security testing"
+    },
+    "bmclapi": {
+        "zh_CN": "BMCLAPI 提供的 Minecraft Maven 依赖文件",
+        "en_US": "Minecraft Maven dependencies provided by BMCLAPI"
+    },
+    "brew.git": {
+        "zh_CN": "Homebrew 包管理器的源码 Git 仓库",
+        "en_US": "Git repository for the Homebrew package manager"
+    },
+    "cachyos": {
+        "zh_CN": "CachyOS 的安装镜像和官方软件包仓库",
+        "en_US": "CachyOS installation images and official packages"
+    },
+    "centos-cloud": {
+        "zh_CN": "适用于云平台的 CentOS 通用系统镜像",
+        "en_US": "Generic CentOS images for cloud platforms"
+    },
+    "centos-stream": {
+        "zh_CN": "CentOS Stream 的安装镜像和官方软件包仓库",
+        "en_US": "CentOS Stream installation images and official packages"
+    },
+    "centos-vault": {
+        "zh_CN": "已停止维护的 CentOS 历史版本软件包仓库",
+        "en_US": "Archived packages for unsupported CentOS releases"
+    },
+    "ceph": {
+        "zh_CN": "高性能对象存储和文件系统",
+        "en_US": "Distributed object storage and file system"
+    },
+    "cpan": {
+        "zh_CN": "Perl 语言软件库",
+        "en_US": "Perl modules and software"
+    },
+    "cran": {
+        "zh_CN": "R 语言的可执行文件、源代码和说明文件，也收录了各种用户撰写的软件包",
+        "en_US": "R binaries, source code, documentation and contributed packages"
+    },
+    "crates.io": {
+        "zh_CN": "Rust 语言的软件包文件与索引",
+        "en_US": "Rust packages and registry index"
+    },
+    "crates.io-index": {
+        "zh_CN": "Rust 软件包注册表 crates.io 的索引",
+        "en_US": "Index for the crates.io Rust package registry"
+    },
+    "ctan": {
+        "zh_CN": "TeX 的各种发行版、软件包和文档",
+        "en_US": "TeX distributions, packages and documentation"
+    },
+    "ctex": {
+        "zh_CN": "CTEX 安装镜像存档",
+        "en_US": "Archive of CTEX installation images"
+    },
+    "cygwin": {
+        "zh_CN": "Cygwin 官方软件包仓库",
+        "en_US": "Official Cygwin packages"
+    },
+    "deb-multimedia": {
+        "zh_CN": "面向 Debian 的第三方多媒体软件包仓库",
+        "en_US": "Third-party multimedia packages for Debian"
+    },
+    "debian": {
+        "zh_CN": "Debian Linux 的官方软件包仓库",
+        "en_US": "Official Debian packages"
+    },
+    "debian-cd": {
+        "zh_CN": "Debian Linux 的安装镜像",
+        "en_US": "Debian installation images"
+    },
+    "debian-cdimage": {
+        "zh_CN": "Debian 每日和每周构建的安装镜像",
+        "en_US": "Daily and weekly Debian installation images"
+    },
+    "debian-multimedia": {
+        "zh_CN": "Debian Linux 第三方多媒体软件源",
+        "en_US": "Third-party multimedia packages for Debian"
+    },
+    "debian-security": {
+        "zh_CN": "Debian Linux 的安全更新",
+        "en_US": "Debian security updates"
+    },
+    "debiancn": {
+        "zh_CN": "Debian 中文社区维护的软件包仓库",
+        "en_US": "Packages maintained by the Debian Chinese community"
+    },
+    "debuginfod": {
+        "zh_CN": "部分发行版的调试符号服务器缓存",
+        "en_US": "Debug symbol server cache for selected distributions"
+    },
+    "deepin": {
+        "zh_CN": "Deepin Linux 的官方软件包仓库",
+        "en_US": "Official deepin Linux packages"
+    },
+    "deepin-cd": {
+        "zh_CN": "Deepin Linux 的安装镜像",
+        "en_US": "deepin Linux installation images"
+    },
+    "docker-ce": {
+        "zh_CN": "Docker Community Edition 的安装包",
+        "en_US": "Docker Community Edition packages"
+    },
+    "elpa": {
+        "zh_CN": "Emacs 内建包管理器 package.el 的软件源",
+        "en_US": "Package archives for the built-in Emacs package manager, package.el"
+    },
+    "elrepo": {
+        "zh_CN": "RHEL 及其变体的 RPM 软件包仓库",
+        "en_US": "RPM packages for RHEL and related distributions"
+    },
+    "emacs.git": {
+        "zh_CN": "GNU Emacs 的源码 Git 仓库",
+        "en_US": "GNU Emacs source code Git repository"
+    },
+    "epel": {
+        "zh_CN": "企业版 Linux 附加软件包",
+        "en_US": "Extra Packages for Enterprise Linux"
+    },
+    "epel-archive": {
+        "zh_CN": "历史版本的企业版 Linux 附加软件包",
+        "en_US": "Archived Extra Packages for Enterprise Linux"
+    },
+    "fedora": {
+        "zh_CN": "Fedora Linux 的安装镜像和官方软件包仓库",
+        "en_US": "Fedora Linux installation images and official packages"
+    },
+    "fedora-altarch": {
+        "zh_CN": "Fedora Linux 额外平台的安装镜像和官方软件包仓库",
+        "en_US": "Fedora Linux installation images and packages for additional architectures"
+    },
+    "flathub": {
+        "zh_CN": "面向 Linux 桌面的 Flatpak 应用仓库",
+        "en_US": "Flatpak applications for Linux desktops"
+    },
+    "freebsd": {
+        "zh_CN": "FreeBSD 的安装镜像和系统发布文件",
+        "en_US": "FreeBSD installation images and release files"
+    },
+    "freebsd-pkg": {
+        "zh_CN": "FreeBSD 的官方二进制软件包仓库",
+        "en_US": "Official FreeBSD binary packages"
+    },
+    "freebsd-ports": {
+        "zh_CN": "FreeBSD Ports 软件集合",
+        "en_US": "FreeBSD Ports Collection"
+    },
+    "gentoo": {
+        "zh_CN": "Gentoo Linux 的 Stage 3 镜像",
+        "en_US": "Gentoo Linux stage 3 archives"
+    },
+    "gentoo-portage": {
+        "zh_CN": "Gentoo Linux 的 Portage 包管理器镜像源（HTTP / rsync 访问）",
+        "en_US": "Gentoo Portage tree, available over HTTP and rsync"
+    },
+    "gentoo.git": {
+        "zh_CN": "Gentoo Linux 源代码镜像的 Git 仓库",
+        "en_US": "Git mirror of Gentoo Linux sources"
+    },
+    "ghcup": {
+        "zh_CN": "GHCup 提供的 Haskell 工具链安装元数据与二进制文件",
+        "en_US": "Haskell toolchain installation metadata and binaries for GHCup"
+    },
+    "gimp": {
+        "zh_CN": "GIMP 图像处理软件的源码与发布文件",
+        "en_US": "GIMP image editor source code and releases"
+    },
+    "github-release": {
+        "zh_CN": "一些项目的 Github Release 镜像",
+        "en_US": "GitHub release assets for selected projects"
+    },
+    "gmt": {
+        "zh_CN": "通用制图工具 GMT 的源码与发布文件",
+        "en_US": "Generic Mapping Tools source code and releases"
+    },
+    "gmtdata": {
+        "zh_CN": "GMT 使用的全球地理与地球科学数据集",
+        "en_US": "Global geographic and geoscience datasets for GMT"
+    },
+    "gnu": {
+        "zh_CN": "GNU 项目的软件包（源代码、文档和部分平台的二进制文件）",
+        "en_US": "GNU project source code, documentation and binaries for selected platforms"
+    },
+    "hackage": {
+        "zh_CN": "Haskell 社区的中心软件包仓库",
+        "en_US": "Central package archive for the Haskell community"
+    },
+    "homebrew-bottles": {
+        "zh_CN": "预编译的 Homebrew 软件包",
+        "en_US": "Prebuilt Homebrew packages"
+    },
+    "immortalwrt": {
+        "zh_CN": "面向路由器和嵌入式设备的 ImmortalWrt 固件与软件包",
+        "en_US": "ImmortalWrt firmware and packages for routers and embedded devices"
+    },
+    "incus": {
+        "zh_CN": "Incus 系统容器与虚拟机管理器的软件包",
+        "en_US": "Packages for the Incus system container and virtual machine manager"
+    },
+    "influxdata": {
+        "zh_CN": "时间序列数据平台",
+        "en_US": "Time series data platform"
+    },
+    "jenkins": {
+        "zh_CN": "用 Java 编写的持续集成框架",
+        "en_US": "Java-based continuous integration server"
+    },
+    "julia-releases": {
+        "zh_CN": "Julia 二进制程序镜像",
+        "en_US": "Julia release binaries"
+    },
+    "kali": {
+        "zh_CN": "Kali Linux 的官方软件包仓库",
+        "en_US": "Official Kali Linux packages"
+    },
+    "kali-images": {
+        "zh_CN": "Kali Linux 的安装镜像",
+        "en_US": "Kali Linux installation images"
+    },
+    "kde-application": {
+        "zh_CN": "KDE 应用程序源码镜像",
+        "en_US": "Source code for KDE applications"
+    },
+    "kernel.org": {
+        "zh_CN": "kernel.org 托管的 Linux 内核及相关项目发布文件",
+        "en_US": "Linux kernel and related project releases hosted on kernel.org"
+    },
+    "knoppix": {
+        "zh_CN": "基于 Debian 的 Live Linux 发行版 KNOPPIX",
+        "en_US": "Debian-based KNOPPIX live Linux distribution"
+    },
+    "knoppix-dvd": {
+        "zh_CN": "KNOPPIX 的 DVD 安装镜像",
+        "en_US": "KNOPPIX DVD images"
+    },
+    "kubernetes": {
+        "zh_CN": "Kubernetes 是用于集群自动部署和管理的开源系统",
+        "en_US": "Open-source system for automating deployment and management of containerized applications"
+    },
+    "lfs": {
+        "zh_CN": "Linux From Scratch 构建系统所需的源码包",
+        "en_US": "Source packages for building Linux From Scratch"
+    },
+    "libnvidia-container": {
+        "zh_CN": "NVIDIA Container Toolkit 的软件包",
+        "en_US": "NVIDIA Container Toolkit packages"
+    },
+    "libreelec": {
+        "zh_CN": "面向家庭影院设备的 LibreELEC 系统镜像",
+        "en_US": "LibreELEC system images for home theater devices"
+    },
+    "lineageos": {
+        "zh_CN": "最大的社区 Android 发行版之一 Lineage 的 ROM",
+        "en_US": "ROMs for LineageOS, a community Android distribution"
+    },
+    "linux.git": {
+        "zh_CN": "Linux 内核源代码的 Git 仓库",
+        "en_US": "Linux kernel source code Git repository"
+    },
+    "linuxmint": {
+        "zh_CN": "Linux Mint 的官方软件源",
+        "en_US": "Official Linux Mint packages"
+    },
+    "linuxmint-cd": {
+        "zh_CN": "Linux Mint 的安装镜像",
+        "en_US": "Linux Mint installation images"
+    },
+    "loongson": {
+        "zh_CN": "用于龙芯电脑的软件包",
+        "en_US": "Packages for Loongson computers"
+    },
+    "manjaro": {
+        "zh_CN": "Manjaro Linux 的官方软件源",
+        "en_US": "Official Manjaro Linux packages"
+    },
+    "mariadb": {
+        "zh_CN": "衍生于 MySQL 的开源关系数据库",
+        "en_US": "Open-source relational database derived from MySQL"
+    },
+    "monitoring-plugins": {
+        "zh_CN": "Nagios 等监控系统使用的检查插件",
+        "en_US": "Check plugins for Nagios and other monitoring systems"
+    },
+    "mooncakes": {
+        "zh_CN": "MoonBit 语言的软件包仓库",
+        "en_US": "MoonBit package registry"
+    },
+    "mooncakes.git": {
+        "zh_CN": "MoonBit 软件包索引的 Git 仓库",
+        "en_US": "Git repository for the MoonBit package index"
+    },
+    "mozilla": {
+        "zh_CN": "Mozilla APT 软件源",
+        "en_US": "Mozilla APT repository"
+    },
+    "msys2": {
+        "zh_CN": "用于编译原生 Windows 程序的类 Linux 开发环境",
+        "en_US": "Unix-like development environment for building native Windows applications"
+    },
+    "mysql-repo": {
+        "zh_CN": "MySQL 数据库的官方软件包仓库",
+        "en_US": "Official MySQL database packages"
+    },
+    "neurodebian": {
+        "zh_CN": "用于神经科学研究的 Debian 软件包源",
+        "en_US": "Debian packages for neuroscience research"
+    },
+    "nginx": {
+        "zh_CN": "Nginx Web 服务器的源码与发布文件",
+        "en_US": "nginx web server source code and releases"
+    },
+    "nix-channels": {
+        "zh_CN": "Nixpkgs 软件包发行版",
+        "en_US": "Release channels for the Nixpkgs package collection"
+    },
+    "node": {
+        "zh_CN": "预编译的 Node.js 二进制程序",
+        "en_US": "Prebuilt Node.js binaries"
+    },
+    "openeuler": {
+        "zh_CN": "openEuler Linux 的安装镜像和官方软件包仓库",
+        "en_US": "openEuler Linux installation images and official packages"
+    },
+    "openresty": {
+        "zh_CN": "基于 Nginx 与 Lua 的高性能 Web 平台",
+        "en_US": "High-performance web platform based on nginx and Lua"
+    },
+    "opensuse": {
+        "zh_CN": "openSUSE 的安装镜像和官方软件包仓库",
+        "en_US": "openSUSE installation images and official packages"
+    },
+    "openvz": {
+        "zh_CN": "OpenVZ 容器虚拟化平台的模板与软件包",
+        "en_US": "Templates and packages for the OpenVZ container virtualization platform"
+    },
+    "openwrt": {
+        "zh_CN": "OpenWrt/LEDE 软件包镜像源",
+        "en_US": "OpenWrt/LEDE packages"
+    },
+    "packaging-gitea": {
+        "zh_CN": "Gitea 的 Debian 和 Ubuntu 软件包",
+        "en_US": "Gitea packages for Debian and Ubuntu"
+    },
+    "packaging-gitea-act-runner": {
+        "zh_CN": "Gitea Actions Runner 的 Debian 和 Ubuntu 软件包",
+        "en_US": "Gitea Actions runner packages for Debian and Ubuntu"
+    },
+    "packman": {
+        "zh_CN": "为 Debian、Fedora、openSUSE、Ubuntu 提供额外和过期软件包的仓库",
+        "en_US": "Additional and archived packages for Debian, Fedora, openSUSE and Ubuntu"
+    },
+    "parrot": {
+        "zh_CN": "Parrot Linux（专注于安全审计的 Linux 发行版）的安装映像和官方软件源",
+        "en_US": "Installation images and official packages for Parrot, a security auditing Linux distribution"
+    },
+    "percona": {
+        "zh_CN": "Percona 数据库产品的软件包仓库",
+        "en_US": "Packages for Percona database products"
+    },
+    "postmarketos": {
+        "zh_CN": "面向移动设备的 postmarketOS 软件包仓库",
+        "en_US": "postmarketOS packages for mobile devices"
+    },
+    "proxmox": {
+        "zh_CN": "服务器虚拟化环境 Linux 发行版 Proxmox VE",
+        "en_US": "Proxmox VE Linux distribution for server virtualization"
+    },
+    "puppy": {
+        "zh_CN": "为家用电脑设计的轻量级 Linux 发行版",
+        "en_US": "Lightweight Linux distribution for home computers"
+    },
+    "pypi": {
+        "zh_CN": "Python 软件包索引源",
+        "en_US": "Python Package Index mirror"
+    },
+    "python": {
+        "zh_CN": "Python 官方源码、软件、文档仓库",
+        "en_US": "Official Python source code, software and documentation"
+    },
+    "qtproject": {
+        "zh_CN": "跨平台软件开发库 Qt 的源码、开发工具、文档等",
+        "en_US": "Source code, development tools and documentation for the Qt cross-platform framework"
+    },
+    "raspberry-pi-os-images": {
+        "zh_CN": "Raspberry Pi OS（原 Raspbian）的安装镜像",
+        "en_US": "Installation images for Raspberry Pi OS (formerly Raspbian)"
+    },
+    "raspberrypi": {
+        "zh_CN": "Raspberry Pi OS 的官方软件包仓库",
+        "en_US": "Official Raspberry Pi OS packages"
+    },
+    "raspbian": {
+        "zh_CN": "为树莓派编译的 Debian 系统软件源",
+        "en_US": "Debian packages compiled for Raspberry Pi"
+    },
+    "raspbian-addons": {
+        "zh_CN": "面向 Raspbian 的第三方附加软件包",
+        "en_US": "Third-party add-on packages for Raspbian"
+    },
+    "remi": {
+        "zh_CN": "包含最新版本 PHP 和 MySQL 的第三方 yum 源",
+        "en_US": "Third-party yum repository with recent PHP and MySQL releases"
+    },
+    "rfc": {
+        "zh_CN": "IETF 发布的 RFC 标准文档",
+        "en_US": "RFC documents published by the IETF"
+    },
+    "rocky": {
+        "zh_CN": "Rocky Linux 的安装镜像和官方软件包仓库",
+        "en_US": "Rocky Linux installation images and official packages"
+    },
+    "ros": {
+        "zh_CN": "ROS 提供一系列程序库和工具以帮助软件开发者创建机器人应用软件",
+        "en_US": "Libraries and tools for building robotics applications with ROS"
+    },
+    "ros2": {
+        "zh_CN": "ROS (Robot Operating System) 2.0 版本",
+        "en_US": "ROS 2 robotics software"
+    },
+    "rosdistro": {
+        "zh_CN": "rosdep 所使用的依赖关系数据库",
+        "en_US": "Dependency database used by rosdep"
+    },
+    "rpmfusion": {
+        "zh_CN": "RPM Fusion 提供了一些 Fedora Project 和 Red Hat 不包含的软件",
+        "en_US": "RPM Fusion packages for software outside the Fedora and Red Hat repositories"
+    },
+    "ruby": {
+        "zh_CN": "Ruby 编程语言的源码与发布文件",
+        "en_US": "Ruby programming language source code and releases"
+    },
+    "rubygems": {
+        "zh_CN": "RubyGems 仓库镜像",
+        "en_US": "RubyGems package repository"
+    },
+    "rust-static": {
+        "zh_CN": "Rust 编程语言工具链镜像",
+        "en_US": "Rust programming language toolchains"
+    },
+    "sagemath": {
+        "zh_CN": "构建在 NumPy, SciPy 等工具之上的开源数学软件系统",
+        "en_US": "Open-source mathematics software built on NumPy, SciPy and other tools"
+    },
+    "salt": {
+        "zh_CN": "基于 Python 的配置管理与运维自动化工具",
+        "en_US": "Python-based configuration management and infrastructure automation tools"
+    },
+    "sb": {
+        "zh_CN": "为 Debian 和 Ubuntu 构建、支持新特性的 Nginx 第三方软件包",
+        "en_US": "Third-party nginx packages with additional features for Debian and Ubuntu"
+    },
+    "slackware": {
+        "zh_CN": "Linux 发行版 Slackware 的源代码和官方软件包仓库",
+        "en_US": "Slackware Linux source code and official packages"
+    },
+    "stackage": {
+        "zh_CN": "Haskell 项目管理器 stack 所需的元数据与 ghc 安装包的镜像",
+        "en_US": "Metadata and GHC distributions for the Haskell Stack tool"
+    },
+    "sury": {
+        "zh_CN": "Ondřej Surý 维护的 Debian PHP 软件包",
+        "en_US": "Debian PHP packages maintained by Ondřej Surý"
+    },
+    "tailscale": {
+        "zh_CN": "Tailscale 组网工具的 Linux 软件包",
+        "en_US": "Linux packages for the Tailscale networking tool"
+    },
+    "tdf": {
+        "zh_CN": "自由的办公软件套件",
+        "en_US": "LibreOffice, a free office suite"
+    },
+    "termux": {
+        "zh_CN": "运行在 Android 上的终端模拟器 Termux 的官方软件包仓库",
+        "en_US": "Official packages for the Termux terminal emulator on Android"
+    },
+    "termux-its-pointless": {
+        "zh_CN": "Termux 的 its-pointless 第三方软件包仓库",
+        "en_US": "Third-party its-pointless packages for Termux"
+    },
+    "trisquel": {
+        "zh_CN": "完全由自由软件组成的 Trisquel GNU/Linux 软件包仓库",
+        "en_US": "Packages for Trisquel GNU/Linux, a distribution made entirely of free software"
+    },
+    "trisquel-images": {
+        "zh_CN": "完全由自由软件组成的 Trisquel GNU/Linux 安装镜像",
+        "en_US": "Installation images for Trisquel GNU/Linux, a distribution made entirely of free software"
+    },
+    "turnkeylinux": {
+        "zh_CN": "预配置服务器应用的 TurnKey GNU/Linux 系统镜像",
+        "en_US": "TurnKey GNU/Linux images with preconfigured server applications"
+    },
+    "ubuntu": {
+        "zh_CN": "流行的 Linux 发行版 Ubuntu 的安装镜像和官方软件包仓库",
+        "en_US": "Ubuntu installation images and official packages"
+    },
+    "ubuntu-cdimage": {
+        "zh_CN": "Ubuntu 及 Ubuntu 衍生版各版本安装镜像",
+        "en_US": "Installation images for Ubuntu and its flavors"
+    },
+    "ubuntu-cloud-images": {
+        "zh_CN": "适用于公有云的 Ubuntu 安装镜像",
+        "en_US": "Ubuntu images for public cloud platforms"
+    },
+    "ubuntu-old-releases": {
+        "zh_CN": "Ubuntu 历史版本的安装镜像与软件包归档",
+        "en_US": "Archived installation images and packages for older Ubuntu releases"
+    },
+    "ubuntu-ports": {
+        "zh_CN": "Ubuntu 面向 ARM、PowerPC 等非 x86 平台的软件包仓库",
+        "en_US": "Ubuntu packages for ARM, PowerPC and other non-x86 platforms"
+    },
+    "ubuntu-releases": {
+        "zh_CN": "包含近几年发行的 Ubuntu 的镜像",
+        "en_US": "Installation images for recent Ubuntu releases"
+    },
+    "videolan-ftp": {
+        "zh_CN": "简称 VLC，是一款自由、开源的跨平台多媒体播放器及框架，可播放大多数多媒体文件",
+        "en_US": "VLC, a free cross-platform multimedia player and framework"
+    },
+    "vim": {
+        "zh_CN": "Vim 文本编辑器的源码与发布文件",
+        "en_US": "Vim text editor source code and releases"
+    },
+    "vyos": {
+        "zh_CN": "面向路由器和防火墙的 VyOS 网络操作系统镜像",
+        "en_US": "VyOS network operating system images for routers and firewalls"
+    },
+    "wine-builds": {
+        "zh_CN": "在类 Unix 系统上运行 Windows 应用的 Wine 软件包",
+        "en_US": "Wine packages for running Windows applications on Unix-like systems"
+    },
+    "winget-fonts": {
+        "zh_CN": "Windows Package Manager 使用的字体软件包索引",
+        "en_US": "Font package index for Windows Package Manager"
+    },
+    "winget-source": {
+        "zh_CN": "Windows Package Manager 的社区软件包索引",
+        "en_US": "Community package index for Windows Package Manager"
+    },
+    "xbmc": {
+        "zh_CN": "开源的多媒体播放器，原名 XBMC",
+        "en_US": "Kodi, the open-source media player formerly known as XBMC"
+    },
+    "xtom": {
+        "zh_CN": "由 xTom 维护的开源软件集合",
+        "en_US": "Collection of open-source software maintained by xTom"
+    },
+    "zerotier": {
+        "zh_CN": "ZeroTier 虚拟组网工具的软件包",
+        "en_US": "Packages for the ZeroTier virtual networking tool"
+    }
 }

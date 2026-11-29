@@ -12,6 +12,10 @@ from utils import CONFIG_FOLDER, get_mirrorz_cname
 with open(CONFIG_FOLDER / "gencontent.json") as f:
     USER_CONFIG: dict = json.load(f)
 
+LANGUAGE = USER_CONFIG.get("language", "zh_CN")
+if LANGUAGE not in ("zh_CN", "en_US"):
+    raise ValueError("language must be zh_CN or en_US")
+
 CNAME_UPSTREAM = USER_CONFIG.get("cname-upstream")
 OUTDIR = USER_CONFIG.get("outdir")
 """Default directory for generated output, if configured."""

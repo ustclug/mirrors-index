@@ -78,11 +78,27 @@ def get_mirrorz_cname(upstream: str | None = None):
     return cname
 
 
+def load_descriptions(language: str) -> dict[str, str]:
+    path = CONFIG_FOLDER / "descriptions.json"
+    if not path.is_file():
+        path = BUNDLED_CONFIG / "descriptions.json"
+    with path.open() as source:
+        entries = json.load(source)
+    descriptions = {}
+    for name, entry in entries.items():
+        if isinstance(entry, str):
+            text = entry
+        else:
+            text = entry.get(language) or entry.get("zh_CN", "")
+        descriptions[name.lower()] = text
+    return descriptions
+
+
 # Used by multiple generators, to directly use reference impl without modification
-def get_isolist():
+def get_isolist(language="zh_CN"):
     genisolist_inifile = CONFIG_FOLDER / "genisolist.ini"
     sections = process_ini(genisolist_inifile)
-    return gen_from_sections(sections)
+    return gen_from_sections(sections, lang=language)
 
 
 def atomic_write(path, content):

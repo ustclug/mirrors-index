@@ -38,6 +38,7 @@ A repo could have multiple Yuki tasks. Yuki tasks are mapped to repositories as 
 
 Optional keys:
 
+* `language`: set to `"en_US"` for English repository descriptions and download labels, or leave unset for the default `"zh_CN"`. The setting applies to homepage data, the static no-JavaScript page and MirrorZ output.
 * `cname-upstream`: optional URL for the MirrorZ canonical-name mapping. Each generation first fetches this URL (default `https://mirrors.cernet.edu.cn/static/json/cname.json`), even when a local `cname.json` exists.
 * `manual-repositories`: repository names to include without Yuki metadata; their Last Update column is left blank.
 * `outdir`: default output directory, overridden by `--outdir` or the `OUTDIR` environment variable.
@@ -49,6 +50,20 @@ Optional keys:
 ### `descriptions.json`
 
 Object mapping repository names to description text, matched case-insensitively and used by both the homepage and MirrorZ output.
+
+Use a string for the same description in both languages, or provide translations
+in the same file:
+
+```json
+{
+  "debian": {"zh_CN": "Debian Linux 的官方软件包仓库", "en_US": "Official Debian packages"},
+  "local": "Local packages"
+}
+```
+
+Missing English descriptions fall back to `zh_CN`. ISO rules can supply
+English labels using genisolist's `[en_US]` keys (for example,
+`distro[en_US]`). Rules without a translation keep their original labels.
 
 ### `genmirrorz.json`
 

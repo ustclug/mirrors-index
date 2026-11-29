@@ -298,8 +298,8 @@ class GenMirrorzTests(unittest.TestCase):
         self.assertIn("missing MirrorZ description for not-configured", logs.output[0])
 
     def test_all_configured_descriptions_are_nonempty(self):
-        self.assertTrue(self.genmirrorz.descriptions)
-        self.assertTrue(all(self.genmirrorz.descriptions.values()))
+        self.assertTrue(self.genmirrorz.descriptions_by_name)
+        self.assertTrue(all(self.genmirrorz.descriptions_by_name.values()))
 
     def test_missing_zfs_skips_repository_size(self):
         site = {}
