@@ -69,6 +69,8 @@ English labels using genisolist's `[en_US]` keys (for example,
 
 `skip` lists repository names excluded from generated output (case-insensitive). `base` is copied into `mirrorz.json`; its `site` object typically sets `url`, `abbr`, `name`, `logo`, `logo_darkmode`, `homepage`, `issue`, `request`, `email`, `group`, and `big`.
 
+The optional `local-cname` object renames repository names and ISO distro names in MirrorZ output before applying MirrorZ's cname.json.
+
 ### `cname.json`
 
 Canonical-name mapping used in MirrorZ output. The generator reads this local file if the upstream fetch fails.

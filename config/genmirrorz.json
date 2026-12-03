@@ -1,5 +1,8 @@
 {
     "skip": ["misc", "ustclug"],
+    "local-cname": {
+        "linux.git": "linux-stable.git"
+    },
     "base": {
         "site": {
             "url": "https://mirrors.ustc.edu.cn",

@@ -61,6 +61,28 @@ class GenMirrorzTests(unittest.TestCase):
     def test_repository_description_is_case_insensitive(self):
         self.assertEqual("Perl 语言软件库", self.genmirrorz.repo_description("CPAN"))
 
+    def test_local_cname_applies_once_before_upstream_lookup(self):
+        with (
+            mock.patch.object(
+                self.genmirrorz, "local_cname", {"cpan": "cran", "cran": "local-r"}
+            ),
+            mock.patch.object(
+                self.genmirrorz, "cname", {"cpan": "CPAN", "cran": "CRAN"}
+            ),
+            mock.patch.object(self.genmirrorz, "add_disk_info_if_available"),
+        ):
+            result = json.loads(
+                self.genmirrorz.get_mirrorz_json(
+                    [("", "", "", "cpan")], [{"distro": "cran"}], [make_meta("cpan")]
+                )
+            )
+
+        (mirror,) = result["mirrors"]
+        self.assertEqual("CRAN", mirror["cname"])
+        self.assertEqual("/cpan", mirror["url"])
+        self.assertEqual("S50X100", mirror["status"])
+        self.assertEqual("local-r", result["info"][0]["distro"])
+
     def test_canonical_name_collision_keeps_last_repository(self):
         with mock.patch.object(
             self.genmirrorz,

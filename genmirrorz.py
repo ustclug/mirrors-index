@@ -19,6 +19,7 @@ with open(CONFIG_FOLDER / "genmirrorz.json") as f:
     options = json.load(f)
     base = options["base"]
     skiplist = options.get("skip", [])
+    local_cname = options.get("local-cname", {})
 
 descriptions_by_name = load_descriptions(gencontent.LANGUAGE)
 
@@ -42,6 +43,7 @@ class RepoContribution:
 
 
 def name_func(name: str) -> str:
+    name = local_cname.get(name, name)
     return cname.get(name, name)
 
 
