@@ -7,7 +7,7 @@ FRONTEND_FILES := playwright.config.ts frontend/*.ts frontend/*.tsx tests/e2e/*.
 
 .PHONY: build dev example typecheck format lint test install clean
 
-build: clean typecheck
+build: clean
 	mkdir -p $(STATIC_OUT)/js $(STATIC_OUT)/css $(OUTDIR)/status
 	$(ESBUILD) $(ESBUILD_ENTRIES) $(ESBUILD_FLAGS) --minify --outdir=$(STATIC_OUT) --entry-names=[ext]/[name]-[hash] --metafile=$(OUTDIR)/esbuild-meta.json
 	cp -a static/fonts $(STATIC_OUT)/
@@ -38,7 +38,7 @@ lint:
 	ruff check .
 	prettier --check $(FRONTEND_FILES)
 
-test: build lint
+test: typecheck build lint
 	python3 tools/check_bundle_size.py
 	python3 -m unittest discover -s tests -p 'test_*.py'
 	python3 tests/render_fixture.py

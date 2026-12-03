@@ -11,9 +11,8 @@ All of these can be fetched from Debian 13 official repo:
 * python3
 * python3-requests
 * python3-jinja2
-* nodejs
 * esbuild
-* typescript
+* node-typescript (dev, only for type checking)
 * systemd (optional: the timer to run generation)
 
 pnpm and Playwright are only needed for e2e tests (Debian bug [#1153120](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1153120) makes it necessary to be installed from npmjs); ruff and ty are only needed for Python linting and type checking. None of them are required for deployment.
@@ -81,7 +80,7 @@ ISO discovery configuration passed to genisolist, including the files under `z-g
 
 ## Build and deploy
 
-The browser application uses the Preact copy under `vendor/`, while repository discovery and page data generation remain in Python. Production does not need npm or pnpm. Build on the production machine and install the static application into the web root:
+The standalone esbuild binary bundles the browser application with Preact from `vendor/`. On Debian 13, use `apt install --no-install-recommends esbuild` to install the bundler. Build on the production machine and install the static application into the web root:
 
 ```shell
 make build  # only run this when the frontend source code is updated
@@ -130,7 +129,8 @@ docker run --rm -it -v "$(pwd):/workspace" -p 8000:8000 mirrors-index-dev
 Use these entry points during development:
 
 ```shell
-make build       # type-check and create production assets under dist/
+make build       # create production assets under dist/
+make typecheck   # check TypeScript and Python types
 make dev         # build and watch file changes
 make format      # format project-owned Python files with Ruff
 make lint        # check Ruff formatting and lint rules
